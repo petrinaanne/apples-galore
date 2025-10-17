@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wilmslow Apple Harvest 2025 - Apples Galore</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Wilmslow Apple Harvest 2025</h1>
+    <p>Celebrating the bounty of our orchards at Apples Galore</p>
+  </header>
+
+  <main>
+    <section class="gallery">
+      <img src="images/apple_tree.jpg" alt="Apple tree in autumn light">
+      <img src="images/apples_bowl.jpg" alt="Basket full of red and green apples">
+      <img src="images/apple_red.jpg" alt="Close-up of a ripe apple on a branch">
+      <img src="images/close_up_tree.jpg" alt="Orchard view with autumn colours">
+    </section>
+
+    <div class="content-sections">
+      <section class="recipes">
+        <h2>🍏 Our Favourite Apple Recipes 🍎</h2>
+        <p><em>Here’s where you can share and discover delicious ways to use this year’s harvest!</em></p>
+        <form class="recipe-form" id="recipeForm">
+          <input type="text" id="recipeTitle" placeholder="Recipe title" required>
+          <textarea id="recipeContent" rows="4" placeholder="Write your recipe here..." required></textarea>
+          <button type="submit">Add Recipe</button>
+        </form>
+        <div class="recipe-list" id="recipeList"></div>
+      </section>
+
+      <section class="views">
+        <h2>🌳 Views From Around the Garden 🌿</h2>
+        <p><em>Enjoy some lovely moments captured around our orchard gardens this season.</em></p>
+        <div class="views-gallery" id="viewsGallery">
+          <img src="images/leaves_in_bush.jpg" alt="Autumn leaves fall into bush">
+          <img src="images/frog.jpg" alt="Autumn colours on the frog">
+          <img src="images/apple_on_tree.jpg" alt="Close-up of apple on a tree">
+          <img src="images/close_up_tree.jpg" alt="A quiet corner of the orchard">
+          <img src="images/red_leaves.jpg" alt="The leaves turning red">
+          <img src="images/orange_leaves.jpg" alt="The leaves turning orange">
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <img src="" alt="Expanded view">
+  </div>
+
+  <footer>
+    &copy; 2025 Apples Galore, Wilmslow — Celebrating Nature’s Sweetest Season
+  </footer>
+
+  <script src="app.js">
+  </script>
+</body>
+</html>
+
